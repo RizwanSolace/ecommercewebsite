@@ -1,0 +1,265 @@
+ .head {
+     text-align: center
+ }
+
+ .contain .header {
+     border: 1px solid black;
+ }
+
+
+ .header {
+     display: flex;
+     flex-direction: row;
+
+     justify-content: space-around;
+     align-items: center;
+     border: 1px solid black;
+     height: 80px;
+
+
+
+
+
+
+
+ }
+
+ .logo {
+     border: 1px solid black
+ }
+
+ .header .logo {
+     width: 150px;
+     height: 50px;
+     text-align: center;
+     border: 1px solid black;
+     border-radius: 70%;
+     background-color: rgb(233, 233, 233);
+     border-right: 1px solid black;
+ }
+
+ .header .search {
+     width: 80%;
+     height: 30px;
+     display: flex;
+     flex-direction: row;
+
+
+ }
+
+ .card {
+     height: 100%;
+ }
+
+
+ /* .search {
+        width: 100%;
+
+
+    } */
+
+ .search input {
+     width: 100%;
+     height: 30px;
+     border: 1px solid black;
+     background-color: lightblue;
+     cursor: pointer;
+ }
+
+ .main {
+     display: flex;
+     flex-direction: row;
+
+     text-align: center;
+     border: 1px solid black;
+     /* height: 500px; */
+
+ }
+
+ .main .sidebar {
+     padding: 20px;
+     width: 20%;
+     border: 1px solid black;
+     min-height: 200px;
+     /* height: 500px; */
+     background-color: rgb(46, 165, 42);
+
+
+ }
+
+ .sidebar a {
+     text-decoration: none;
+     color: black;
+ }
+
+ .sidebar li {
+     margin: 10px 0;
+ }
+
+.hero {
+     background: lightblue;
+     text-align: center;
+
+ }
+
+ .category-container {
+     display: flex;
+     justify-content: space-around;
+
+ }
+
+ .category {
+     border: 1px solid black;
+     padding: 15px;
+     width: 20%;
+ }
+
+ .product {
+     border: 1px solid black;
+     padding: 15px;
+     width: 200px;
+ }
+.product-img {
+    width: 100%;
+    height: clamp(220px, 32vw, 350px);
+    max-width: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Product cards:
+   mobile = 1 item per row
+   tablet and laptop = 2 items per row
+   xl desktop = 4 items per row */
+.row .col-sm-6.col-xl-3 {
+    width: 100%;
+}
+
+ .main .content {
+     padding: 10px;
+     width: 80%;
+     border: 1px solid black;
+     min-height: 300px;
+     /* height: 500px; */
+     background-color: aquamarine
+ }
+
+ .footer {
+     display: flex;
+     justify-content: space-around;
+     padding: 20px;
+     border-top: 1px solid black;
+     background-color: #f1f1f1;
+ }
+
+ .footer-section {
+     width: 30%;
+ }
+
+ .footer-section ul {
+     list-style: none;
+     padding: 0;
+ }
+
+ .footer-section a {
+     text-decoration: none;
+     color: black;
+ }
+
+ .footer-section a:hover {
+     text-decoration: underline;
+ }
+
+/* Social links */
+.social a {
+    display: block;
+    margin: 5px 0;
+}
+
+.social-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.social-link i {
+    font-size: 1.1rem;
+}
+
+.social-link:hover {
+    transform: translateX(4px);
+}
+
+.social-facebook {
+    color: #1877f2;
+}
+
+.social-instagram {
+    color: #e4405f;
+}
+
+.social-twitter {
+    color: #1da1f2;
+}
+
+@media (max-width: 575.98px) {
+    .main {
+        flex-direction: column;
+    }
+
+    .main .sidebar,
+    .main .content {
+        width: 100%;
+    }
+
+    .product-img {
+        height: 220px;
+        object-fit: contain;
+        background-color: #f8f9fa;
+    }
+
+    .card-body .d-flex.justify-content-between.align-items-center.mt-3 {
+        flex-direction: column;
+        align-items: stretch !important;
+        gap: 12px;
+    }
+
+    .card-body .d-flex.justify-content-between.align-items-center.mt-3 .btn {
+        width: 100%;
+    }
+}
+
+@media (min-width: 576px) and (max-width: 991.98px) {
+    .product-img {
+        height: 240px;
+        object-fit: contain;
+        background-color: #f8f9fa;
+    }
+}
+
+@media (min-width: 576px) and (max-width: 1199.98px) {
+    .row .col-sm-6.col-xl-3 {
+        width: 50%;
+    }
+}
+
+@media (min-width:426px) and (max-width: 768px) {
+    .main .sidebar {
+        width: 50%;
+    }
+
+    .main .content {
+        width: 50%;
+    }
+    
+}
+
+@media (min-width: 1200px) {
+    .row .col-sm-6.col-xl-3 {
+        width: 25%;
+    }
+}
+

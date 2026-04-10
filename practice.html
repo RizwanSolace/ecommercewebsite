@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" placeholder="Enter age" id="abc"/>
+    <button onclick="abc()">Check</button>
+    <p class="ans"></p>
+</body>
+ <script>
+    let a=document.getElementById("abc");
+    function abc(){
+    if(a.value<18){
+     document.writeln("Invalid age")
+
+    }
+    else{
+          document.writeln("Valid Age");
+
+    }
+}
+    </script>
+</html>
